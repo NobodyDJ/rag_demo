@@ -1,0 +1,33 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local vector databases and generated indexes
+chroma_db/
+rag/chroma_db/
+agent/chroma_db/
+md5.text
+
+# OS
+.DS_Store
+Thumbs.db
